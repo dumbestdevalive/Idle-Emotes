@@ -34,4 +34,5 @@ Add custom emotes from rpemotes or other packs by adding entries to `Config.Emot
 
 ## Dependencies
 
-- rpemotes
+- [RPEmotes]([https://example.com](https://github.com/Daudeuf/rpemotes))
+
